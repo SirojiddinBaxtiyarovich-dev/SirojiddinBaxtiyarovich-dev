@@ -103,27 +103,27 @@ class Engineer:
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/cards/schoolos.svg" width="100%" alt="TRION / SchoolOS: modular Django backend with 15 domain apps, JWT auth, Celery and Redis, PostgreSQL"/>
-<p align="center"><sub>Private repository · <a href="https://www.instagram.com/trion_team/">TRION team</a></sub></p>
+<a href="https://github.com/SirojiddinBaxtiyarovich-dev/schoolOS"><img src="assets/cards/schoolos.svg" width="100%" alt="TRION / SchoolOS: modular Django backend with 15 domain apps, JWT auth, Celery and Redis, PostgreSQL"/></a>
+<p align="center"><a href="https://github.com/SirojiddinBaxtiyarovich-dev/schoolOS"><b>Repository</b></a> · <a href="https://www.instagram.com/trion_team/">TRION team</a> · <sub>private</sub></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/cards/cefr-edge.svg" width="100%" alt="CEFR Edge: REST backend serving AI speaking and writing evaluation via Gemini"/>
-<p align="center"><sub>Private repository</sub></p>
+<a href="https://github.com/SirojiddinBaxtiyarovich-dev/CEFR-Edge"><img src="assets/cards/cefr-edge.svg" width="100%" alt="CEFR Edge: REST backend serving AI speaking and writing evaluation via Gemini"/></a>
+<p align="center"><a href="https://github.com/SirojiddinBaxtiyarovich-dev/CEFR-Edge"><b>Repository</b></a> · <sub>private, formerly Speak-AI</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="assets/cards/eduflow.svg" width="100%" alt="EduFlow: CRM API for training centres with payments, attendance, JWT roles and a Telegram bot"/>
-<p align="center"><sub>Private repository</sub></p>
+<a href="https://github.com/SirojiddinBaxtiyarovich-dev/EduFlow"><img src="assets/cards/eduflow.svg" width="100%" alt="EduFlow: CRM API for training centres with payments, attendance, JWT roles and a Telegram bot"/></a>
+<p align="center"><a href="https://github.com/SirojiddinBaxtiyarovich-dev/EduFlow"><b>Repository</b></a> · <sub>private</sub></p>
 </td>
 <td width="50%" valign="top">
 <img src="assets/cards/avangard.svg" width="100%" alt="AVANGARD: hierarchical school to district to region reporting system"/>
-<p align="center"><sub>Private repository</sub></p>
+<p align="center"><sub>Private, not hosted on GitHub</sub></p>
 </td>
 </tr>
 </table>
 
-<p align="center"><sub>Source is private for now. Happy to walk through the architecture and code on a call.</sub></p>
+<p align="center"><sub>Repositories are private for now. Happy to give access or walk through the architecture on a call.</sub></p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
