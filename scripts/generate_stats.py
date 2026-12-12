@@ -26,7 +26,7 @@ TOKEN = os.environ["GITHUB_TOKEN"]
 SANS = "'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif"
 MONO = "'JetBrains Mono', Consolas, 'Ubuntu Mono', 'Liberation Mono', monospace"
 EXCLUDED_LANGS = {"CSS", "SCSS", "HTML"}  # markup/styles, mostly vendored templates
-LANG_COLORS = ["#22D3EE", "#3B82F6", "#8B5CF6", "#38BDF8", "#A78BFA", "#64748B"]
+LANG_COLORS = ["#2DD4BF", "#38BDF8", "#5EEAD4", "#0EA5E9", "#99F6E4", "#64748B"]
 
 QUERY = """
 query($login: String!) {
@@ -113,7 +113,7 @@ def frame(w: int, h: int, title: str, body: str, style: str = "") -> str:
   </style>
   <g clip-path="url(#c)">
     <rect width="{w}" height="{h}" fill="url(#bg)"/>
-    <text x="26" y="38" font-family="{MONO}" font-size="12" fill="#22D3EE" letter-spacing="2.5">{escape(title.upper())}</text>
+    <text x="26" y="38" font-family="{MONO}" font-size="12" fill="#2DD4BF" letter-spacing="2.5">{escape(title.upper())}</text>
     {body}
     <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="15.5" fill="none" stroke="#1E3A5F"/>
   </g>
@@ -134,7 +134,7 @@ def stats_svg(a: Counter) -> str:
         y = 74 + i * 30
         rows.append(
             f'<g class="up" style="animation-delay:{0.1 + i * 0.1:.1f}s">'
-            f'<rect x="26" y="{y - 10}" width="4" height="12" rx="1" fill="#22D3EE" fill-opacity="{0.9 - i * 0.12:.2f}"/>'
+            f'<rect x="26" y="{y - 10}" width="4" height="12" rx="1" fill="#2DD4BF" fill-opacity="{0.9 - i * 0.12:.2f}"/>'
             f'<text x="42" y="{y + 1}" font-family="{SANS}" font-size="14" fill="#94A3B8">{label}</text>'
             f'<text x="434" y="{y + 1}" text-anchor="end" font-family="{MONO}" font-size="16" font-weight="700" fill="#F1F5F9">{val:,}</text></g>'
         )
